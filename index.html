@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contador de Cliques</title>
+</head>
+<body>
+<h1>🖱️ Contador de Cliques</h1>
+<button onclick="clicar()">Clique aqui!</button>
+<p>Você clicou <span id="count">0</span> vezes.</p>
+
+<script>
+let count = 0;
+function clicar() {
+    count++;
+    document.getElementById("count").textContent = count;
+}
+</script>
+</body>
+</html>
